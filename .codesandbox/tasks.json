@@ -2,12 +2,12 @@
   // These tasks will run in order when initializing your CodeSandbox project.
   "setupTasks": [
     {
-      "command": "npm install",
-      "name": "Installing Dependencies"
+      "name": "Install Dependencies",
+      "command": "npm install"
     },
     {
-      "command": "npm start",
-      "name": "n"
+      "name": "Starting app",
+      "command": "npm start"
     }
   ],
 

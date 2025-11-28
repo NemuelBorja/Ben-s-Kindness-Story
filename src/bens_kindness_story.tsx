@@ -990,13 +990,13 @@ const BensKindnessStory = () => {
             onClick={nextPage}
             disabled={
               currentPage === pages.length - 1 ||
-              (currentPage === 4 && !lolaHelped) ||
-              (currentPage === 5 && !sandwichGiven)
+              (currentPage === 5 && !lolaHelped) ||
+              (currentPage === 6 && !sandwichGiven)
             }
             className={`flex items-center gap-2 px-4 md:px-6 py-2 md:py-3 rounded-full font-semibold transition-all ${
               currentPage === pages.length - 1 ||
-              (currentPage === 4 && !lolaHelped) ||
-              (currentPage === 5 && !sandwichGiven)
+              (currentPage === 5 && !lolaHelped) ||
+              (currentPage === 6 && !sandwichGiven)
                 ? "bg-gray-300 text-gray-500 cursor-not-allowed"
                 : "bg-blue-500 text-white hover:bg-blue-600 hover:scale-105 shadow-lg"
             }`}
